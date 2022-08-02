@@ -1,7 +1,4 @@
 # File Info for the Steam Deck UI
-
-Written by ElliotGamer3
-
 ---
 
 ## Table of Contents
