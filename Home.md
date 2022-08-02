@@ -1,6 +1,4 @@
 # File Info for the Steam Deck UI
----
-
 ## Table of Contents
 
 -   Overview
