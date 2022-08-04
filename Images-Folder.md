@@ -60,7 +60,7 @@
 <tr style="text-align:center;">
 <td>bump_paper_e.png</td>
 <td>68650</td>
-<td>Unknown</td>
+<td>256 x 256</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -89,7 +89,7 @@
 <tr style="text-align:center;">
 <td>bump_paper_n.png</td>
 <td>67587</td>
-<td>Unknown</td>
+<td>256 x 256</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -118,7 +118,7 @@
 <tr style="text-align:center;">
 <td>bump_paper_s.png</td>
 <td>67883</td>
-<td>Unknown</td>
+<td>256 x 256</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -147,7 +147,7 @@
 <tr style="text-align:center;">
 <td>bump_paper_w.png</td>
 <td>68829</td>
-<td>Unknown</td>
+<td>256 x 256</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -176,7 +176,7 @@
 <tr style="text-align:center;">
 <td>config1.png</td>
 <td>670267</td>
-<td>Unknown</td>
+<td>259 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -205,7 +205,7 @@
 <tr style="text-align:center;">
 <td>configurator_nonverified1.png</td>
 <td>10593</td>
-<td>Unknown</td>
+<td>105 x 989</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -234,7 +234,7 @@
 <tr style="text-align:center;">
 <td>controller_generic_mouse_move_trigger_click.png</td>
 <td>16443730</td>
-<td>Unknown</td>
+<td>720 x 1280</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -263,7 +263,7 @@
 <tr style="text-align:center;">
 <td>controller_generic.png</td>
 <td>60439</td>
-<td>Unknown</td>
+<td>720 x 1280</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -292,7 +292,7 @@
 <tr style="text-align:center;">
 <td>controller_generic_thumbstick_move.png</td>
 <td>16012023</td>
-<td>Unknown</td>
+<td>720 x 1280</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -321,7 +321,7 @@
 <tr style="text-align:center;">
 <td>controller_generic_trackpad_and_thumbsticks_move.png</td>
 <td>15165105</td>
-<td>Unknown</td>
+<td>720 x 1280</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -350,7 +350,7 @@
 <tr style="text-align:center;">
 <td>controller_nintendo_layout.png</td>
 <td>123263</td>
-<td>Unknown</td>
+<td>248 x 433</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -379,7 +379,7 @@
 <tr style="text-align:center;">
 <td>controller_standard_layout.png</td>
 <td>123097</td>
-<td>Unknown</td>
+<td>248 x 433</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -408,7 +408,7 @@
 <tr style="text-align:center;">
 <td>deck_boot_transition.png</td>
 <td>665918</td>
-<td>Unknown</td>
+<td>450 x 450</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -437,7 +437,7 @@
 <tr style="text-align:center;">
 <td>defaultappimage.png</td>
 <td>107476</td>
-<td>Unknown</td>
+<td>539 x 359</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -466,7 +466,7 @@
 <tr style="text-align:center;">
 <td>eaplay_collection.jpg</td>
 <td>122209</td>
-<td>Unknown</td>
+<td>396 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>JPG Image</td>
@@ -495,7 +495,7 @@
 <tr style="text-align:center;">
 <td>external_controllers.png</td>
 <td>86951</td>
-<td>Unknown</td>
+<td>391 x 1449</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -524,7 +524,7 @@
 <tr style="text-align:center;">
 <td>glyph_x.png</td>
 <td>12332</td>
-<td>Unknown</td>
+<td>136 x 137</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -553,7 +553,7 @@
 <tr style="text-align:center;">
 <td>img_welcometolibrary_bg.jpg</td>
 <td>129118</td>
-<td>Unknown</td>
+<td>622 x 1920</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>JPG Image</td>
@@ -582,7 +582,7 @@
 <tr style="text-align:center;">
 <td>launcher.png</td>
 <td>635374</td>
-<td>Unknown</td>
+<td>337 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -611,7 +611,7 @@
 <tr style="text-align:center;">
 <td>library_capsule.png</td>
 <td>59604</td>
-<td>Unknown</td>
+<td>900 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -640,7 +640,7 @@
 <tr style="text-align:center;">
 <td>library_hero.png</td>
 <td>84153</td>
-<td>Unknown</td>
+<td>620 x 1920</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -669,7 +669,7 @@
 <tr style="text-align:center;">
 <td>library_logo_transparent.png</td>
 <td>15525</td>
-<td>Unknown</td>
+<td>360 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -698,7 +698,7 @@
 <tr style="text-align:center;">
 <td>magnify.png</td>
 <td>938790</td>
-<td>Unknown</td>
+<td>337 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -727,7 +727,7 @@
 <tr style="text-align:center;">
 <td>nonverified_3.png</td>
 <td>149644</td>
-<td>Unknown</td>
+<td>282 x 515</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -756,7 +756,7 @@
 <tr style="text-align:center;">
 <td>osk2.png</td>
 <td>293881</td>
-<td>Unknown</td>
+<td>337 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -785,7 +785,7 @@
 <tr style="text-align:center;">
 <td>pagebg.jpg</td>
 <td>42970</td>
-<td>Unknown</td>
+<td>871 x 600</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>JPG Image</td>
@@ -814,7 +814,7 @@
 <tr style="text-align:center;">
 <td>paper.jpg</td>
 <td>37742</td>
-<td>Unknown</td>
+<td>650 x 650</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>JPG Image</td>
@@ -843,7 +843,7 @@
 <tr style="text-align:center;">
 <td>rebroadcast.png</td>
 <td>13403</td>
-<td>Unknown</td>
+<td>34 x 350</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -872,7 +872,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_left.png</td>
 <td>228485</td>
-<td>Unknown</td>
+<td>464 x 643</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -901,7 +901,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_mouse_move_trigger_click.png</td>
 <td>813670</td>
-<td>Unknown</td>
+<td>360 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -930,7 +930,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_right.png</td>
 <td>117362</td>
-<td>Unknown</td>
+<td>464 x 643</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -959,7 +959,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_thumbstick_move.png</td>
 <td>295046</td>
-<td>Unknown</td>
+<td>360 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -988,7 +988,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_touchscreen.png</td>
 <td>1157762</td>
-<td>Unknown</td>
+<td>360 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -1017,7 +1017,7 @@
 <tr style="text-align:center;">
 <td>steamdeck_trackpad_and_thumbsticks_move.png</td>
 <td>234037</td>
-<td>Unknown</td>
+<td>360 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -1046,7 +1046,7 @@
 <tr style="text-align:center;">
 <td>steam_spinner.png</td>
 <td>1606930</td>
-<td>Unknown</td>
+<td>210 x 210</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -1075,7 +1075,7 @@
 <tr style="text-align:center;">
 <td>store_capsule_main.png</td>
 <td>25095</td>
-<td>Unknown</td>
+<td>353 x 616</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -1104,7 +1104,7 @@
 <tr style="text-align:center;">
 <td>test_hero_image_mask.png</td>
 <td>16466</td>
-<td>Unknown</td>
+<td>207 x 640</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
@@ -1133,7 +1133,7 @@
 <tr style="text-align:center;">
 <td>whatsnew_playnext.jpg</td>
 <td>121572</td>
-<td>Unknown</td>
+<td>405 x 1282</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>JPG Image</td>
@@ -1162,7 +1162,7 @@
 <tr style="text-align:center;">
 <td>workshopbackground.png</td>
 <td>24347</td>
-<td>Unknown</td>
+<td>370 x 1915</td>
 <td>N/a</td>
 <td>N/a</td>
 <td>PNG Image</td>
