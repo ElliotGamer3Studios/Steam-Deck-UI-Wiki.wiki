@@ -29,7 +29,7 @@ The other pages (linked below) contain information on the other files. These are
 
 -   [Images Folder](./wiki/Images-Folder#Table-of-Contents)
     -   [Images / Controller Folder](./wiki/Images-Controller-Folder#Table-of-Contents)
--   [Sound Folder](./wiki/Sound-Folder#Table-of-Contents)
+-   [Sounds Folder](./wiki/Sounds-Folder#Table-of-Contents)
 
 ---
 
