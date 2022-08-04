@@ -6,7 +6,7 @@
 -   [Movies](./wiki#Movies)
     -   [Power On / Enter Gaming Mode Video](./wiki#Power-On--Enter-Gaming-Mode-Video)
     -   [Suspend Animation (Enter Sleep Mode)](./wiki#Suspend-Animation-enter-sleep-mode)
-    -   [Suspend Animation From Throbber(Enter Sleep Mode)](./wiki#suspend-animation-from-throbber-enter-sleep-mode)
+    -   [Suspend Animation From Throbber (Enter Sleep Mode)](./wiki#suspend-animation-from-throbber-enter-sleep-mode)
 -   [Images](./wiki#Images)
     -   [Spinner Logo](./wiki#Spinner-Logo)
 
