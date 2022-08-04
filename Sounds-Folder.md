@@ -58,7 +58,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/bumper_end.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/bumper_end.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -87,7 +87,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/confirmation_negative.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/confirmation_negative.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -116,7 +116,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/confirmation_positive.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/confirmation_positive.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -145,7 +145,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_achievement_toast.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_achievement_toast.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -174,7 +174,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_bumper_end_02.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_bumper_end_02.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -203,7 +203,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_default_activation.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_default_activation.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -232,7 +232,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_hide_modal.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_hide_modal.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -261,7 +261,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_into_game_detail.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_into_game_detail.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -290,7 +290,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_launch_game.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_launch_game.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -319,7 +319,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_message_toast.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_message_toast.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -348,7 +348,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_misc_01.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_misc_01.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -377,7 +377,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_misc_08.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_misc_08.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -406,7 +406,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_misc_10.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_misc_10.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -435,7 +435,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_navigation.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_navigation.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -464,7 +464,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_out_of_game_detail.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_out_of_game_detail.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -493,7 +493,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_show_modal.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_show_modal.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -522,7 +522,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_side_menu_fly_in.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_side_menu_fly_in.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -551,7 +551,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_side_menu_fly_out.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_side_menu_fly_out.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -580,7 +580,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_slider_down.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_slider_down.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -609,7 +609,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_slider_up.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_slider_up.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -638,7 +638,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_switch_toggle_off.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_switch_toggle_off.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -667,7 +667,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_switch_toggle_on.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_switch_toggle_on.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -696,7 +696,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_tab_transition_01.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_tab_transition_01.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -725,7 +725,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_tile_scroll.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_tile_scroll.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -754,7 +754,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_toast.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_toast.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -783,7 +783,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_typing.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_typing.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -812,7 +812,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/deck_ui_volume.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/deck_ui_volume.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -841,7 +841,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>WAV Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/pop_sound.wav</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/pop_sound.wav</td>
 <td>No</td>
 </tr>
 </table>
@@ -870,7 +870,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>M4A Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/steam_at_mention.m4a</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/steam_at_mention.m4a</td>
 <td>No</td>
 </tr>
 </table>
@@ -899,7 +899,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>M4A Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/steam_chatroom_notification.m4a</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/steam_chatroom_notification.m4a</td>
 <td>No</td>
 </tr>
 </table>
@@ -928,7 +928,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>M4A Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/ui_steam_message_old_smooth.m4a</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/ui_steam_message_old_smooth.m4a</td>
 <td>No</td>
 </tr>
 </table>
@@ -957,7 +957,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>M4A Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/ui_steam_smoother_friend_join.m4a</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/ui_steam_smoother_friend_join.m4a</td>
 <td>No</td>
 </tr>
 </table>
@@ -986,7 +986,7 @@
 <td>N/a</td>
 <td>Yes</td>
 <td>M4A Audio</td>
-<td>/home/deck/.steam/steam/Steam/steamui/sound/ui_steam_smoother_friend_online.m4a</td>
+<td>/home/deck/.steam/steam/Steam/steamui/sounds/ui_steam_smoother_friend_online.m4a</td>
 <td>No</td>
 </tr>
 </table>
