@@ -105,7 +105,7 @@ Do Steam OS updates reset the changes?
 
 ### Notes
 
-> This animation is used when entering sleep mode.
+> This animation is used when entering sleep mode. Appears to have been replaced with [Suspend Animation From Throbber (Enter Sleep Mode)](./wiki#suspend-animation-from-throbber-enter-sleep-mode)
 > It appears that upon waking from sleep the latter half of the animation is played, but I have not tested this theory.
 > I have not test a clip with audio yet
 
@@ -140,7 +140,7 @@ Do Steam OS updates reset the changes?
 
 ### Notes
 
-> I have not seen where this animation is used.
+> This appears to be the suspend animation now.
 
 ### Information
 
