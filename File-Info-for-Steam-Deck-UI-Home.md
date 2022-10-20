@@ -53,6 +53,9 @@ When converting to a `*.WEBM` file, convert from a `*.MP4` file to a `*.WEBM` fi
 
 # FAQ
 
+Doesn't Steam OS now not require this to override the UI?
+> For some elements of the UI such as the boot, suspend, and suspend from throbber movies/animations, yes. Information can be found in the Steam OS Update Blog. If you are looking to replace the boot animation or the suspend animation, the updated official method is better due to less restrictions on size and length of the clip. However, for other element of the UI, such as the spinner, the new method is not supported yet. Therefore, this wiki will continue to provide information based on the old method for all elements due to the amount of work that would be required to update the wiki every time a new UI element becomes supported
+
 Does changing something like the Power On Video require unlocking your memory?
 > I don't believe this is required. Just make sure the size and name are the same as the original.
 
@@ -105,7 +108,7 @@ Do Steam OS updates reset the changes?
 
 ### Notes
 
-> This animation is used when entering sleep mode. Appears to have been replaced with [Suspend Animation From Throbber (Enter Sleep Mode)](./wiki#suspend-animation-from-throbber-enter-sleep-mode)
+> This animation is used when entering sleep mode.[Suspend Animation From Throbber (Enter Sleep Mode)](./wiki#suspend-animation-from-throbber-enter-sleep-mode) is used with the deck performs an upload to the cloud save.
 > It appears that upon waking from sleep the latter half of the animation is played, but I have not tested this theory.
 > I have not test a clip with audio yet
 
@@ -140,7 +143,7 @@ Do Steam OS updates reset the changes?
 
 ### Notes
 
-> This appears to be the suspend animation now.
+> This is the suspend animation when it is performing an update to the cloud save.
 
 ### Information
 
